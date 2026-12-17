@@ -1,0 +1,10 @@
+{
+  "name": "christmas-chess-server",
+  "version": "1.0.0",
+  "description": "Small connection server (PeerJS) for the Christmas Chess game",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "peer": "^1.0.2" },
+  "license": "MIT"
+}

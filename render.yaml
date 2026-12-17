@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: christmas-chess-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
